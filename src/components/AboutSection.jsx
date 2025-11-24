@@ -1,69 +1,43 @@
-// components/AboutSection.tsx
-export default function AboutSection() {
-  return (
-    <section
-      id="about"
-      className="w-full py-16 md:py-24 bg-[#0b0b0b] text-white px-6 md:px-12"
-    >
-      <div className="max-w-5xl mx-auto flex flex-col gap-10">
+import { ArrowRight } from "lucide-react";
 
-        {/* Heading */}
-        <div className="text-center">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 tracking-tight">
-            About Me
-          </h2>
+const AboutSection = () => {
+    return (
+        <section className="relative mt-10 flex items-center justify-center px-6 text-gray-700 dark:text-white overflow-hidden">
+            {/* Soft Premium Glows */}
+            {/* <div className="absolute -top-40 -left-40 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-3xl" />
+            <div className="absolute -bottom-40 -right-40 w-[500px] h-[500px] bg-pink-500/10 rounded-full blur-3xl" /> */}
 
-          <p className="text-gray-300 leading-relaxed text-sm sm:text-base max-w-3xl mx-auto">
-            I’m <span className="text-white font-semibold">Rakesh Roy</span>,
-            a passionate{" "}
-            <span className="text-orange-400 font-semibold">
-              Frontend Developer
-            </span>{" "}
-            who enjoys creating fast, modern and visually clean web applications.
-            I love building user-focused interfaces, solving real-life problems, 
-            and working with technologies that push creativity & performance.
-          </p>
-        </div>
+            <div className="relative max-w-5xl text-center">
+                {/* Top Badge */}
+                {/* <p className="text-sm tracking-widest text-orange-400 font-semibold uppercase">
+                    Welcome to my creative space
+                </p> */}
 
-        {/* Skills */}
-        <div className="flex flex-col gap-6">
+                {/* Main Heading */}
+                <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">
+                    Designing <span className="bg-gradient-to-r from-indigo-400 to-cyan-400 bg-clip-text text-transparent">Premium</span>
+                    <br className="hidden sm:block" /> Web Experiences
+                </h1>
 
-          {/* Skills heading */}
-          <h3 className="text-xl sm:text-2xl font-semibold text-center md:text-left">
-            Skills & Technologies
-          </h3>
+                {/* Description */}
+                <p className="mt-6 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto text-base sm:text-lg">
+                    Developing Full-Stack web applications, using cutting-edge technologies with a strong focus on user experience and performance.
+                </p>
 
-          {/* Skill Badges — responsive wrap */}
-          <div className="flex flex-wrap gap-3 justify-center md:justify-start">
-            {[
-              "JavaScript",
-              "TypeScript",
-              "React",
-              "Next.js",
-              "Node.js",
-              "Express.js",
-              "MongoDB",
-              "TailwindCSS",
-              "Prisma",
-              "Git & GitHub",
-            ].map((skill) => (
-              <span
-                key={skill}
-                className="
-                  px-4 py-1.5 
-                  bg-white/10 text-white rounded-full 
-                  border border-white/20 text-xs sm:text-sm 
-                  backdrop-blur 
-                  hover:bg-white/20 transition
-                "
-              >
-                {skill}
-              </span>
-            ))}
-          </div>
-        </div>
+                {/* CTA Buttons */}
+                <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+                    <button className="group inline-flex items-center justify-center gap-2 rounded-full text-white bg-gradient-to-r from-orange-500 to-pink-500 px-8 py-3 text-sm font-semibold tracking-wide shadow-lg hover:brightness-110 transition">
+                        View Work
+                        <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                    </button>
 
-      </div>
-    </section>
-  );
+                    <button className="rounded-full border border-black/50 dark:border-white/20 px-8 py-3 text-sm font-medium text-gray-700 dark:text-white/80 hover:bg-white/5 backdrop-blur-sm transition">
+                        Let's Talk
+                    </button>
+                </div>
+            </div>
+        </section>
+    )
 }
+
+export default AboutSection
